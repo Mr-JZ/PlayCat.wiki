@@ -17,4 +17,7 @@ We want to use only C++. We want to learn the language in this project to be bet
 1. Camera (I don’t know what we use there)
 
 ## Helpful links
-* https://docs.opencv.org/4.5.1/d9/df8/tutorial_root.html
+### OpenCV
+* tutorial overview: https://docs.opencv.org/4.5.1/d9/df8/tutorial_root.html
+* how to install (linux): https://docs.opencv.org/4.5.1/d7/d9f/tutorial_linux_install.html
+* how to install (windows): https://docs.opencv.org/4.5.1/d3/d52/tutorial_windows_install.html
